@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eos-decay"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = ["torch", "numpy", "scipy", "matplotlib", "pyyaml"]
+
+[project.optional-dependencies]
+report = ["plotly"]   # inlines Plotly into the report; otherwise it loads from the CDN
+
+[tool.setuptools.packages.find]
+where = ["src"]
